@@ -53,7 +53,7 @@
         There are many free online Octave compilers.
       </p>
     </introduction><task><statement>
-          <p>Create the transition matrix <m>P</m> for this web.</p>
+          <p>Create the transition matrix <m>P_*</m> for this web.</p>
         </statement></task><task><statement>
           <p>
             Construct the Google matrix <m>G</m> for this web.
