@@ -95,7 +95,7 @@
             A =
             \underbrace{\begin{pmatrix}
               0 &amp; 1 &amp; 0 \\
-              1 &amp; 0 &amp; 1 \\
+              1 &amp; 0 &amp; 0 \\
               0 &amp; 5 &amp; 1
             \end{pmatrix}}_{A}
             \sim
